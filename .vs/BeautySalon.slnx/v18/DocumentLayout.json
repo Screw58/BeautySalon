@@ -1,0 +1,294 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\macie\\source\\repos\\BeautySalon\\BeautySalon\\Data\\Migrations\\20260602163100_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\models\\availableslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\models\\availableslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|d:\\szko\u0142a\\wsb\\beautysalon\\beautysalon\\beautysalon\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93CB07F-006F-A5C4-E5ED-2727E2533BDE}|BeautySalon\\BeautySalon.csproj|solutionrelative:beautysalon\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "BeautySalon\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "BeautySalon\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T17:13:01.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BeautySalon\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BeautySalon\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-02T17:00:07.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "BeautySalon\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "BeautySalon\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-02T16:46:27.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BeautySalon\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BeautySalon\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T16:45:01.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\appsettings.json",
+              "RelativeDocumentMoniker": "BeautySalon\\appsettings.json",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\appsettings.json",
+              "RelativeToolTip": "BeautySalon\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-02T16:56:02.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "BeautySalon\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "BeautySalon\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:24:59.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "BeautySalon\\Data\\DbSeeder.cs",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "BeautySalon\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:33:46.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "BeautySalon\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "BeautySalon\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T17:13:43.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Program.cs",
+              "RelativeDocumentMoniker": "BeautySalon\\Program.cs",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Program.cs",
+              "RelativeToolTip": "BeautySalon\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:27:57.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReservationsController.cs",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Controllers\\ReservationsController.cs",
+              "RelativeDocumentMoniker": "BeautySalon\\Controllers\\ReservationsController.cs",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Controllers\\ReservationsController.cs",
+              "RelativeToolTip": "BeautySalon\\Controllers\\ReservationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:40:01.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "site.js",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "BeautySalon\\wwwroot\\js\\site.js",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "BeautySalon\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-02T16:46:06.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ServicesController.cs",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Controllers\\ServicesController.cs",
+              "RelativeDocumentMoniker": "BeautySalon\\Controllers\\ServicesController.cs",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Controllers\\ServicesController.cs",
+              "RelativeToolTip": "BeautySalon\\Controllers\\ServicesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:38:08.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260602163100_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\macie\\source\\repos\\BeautySalon\\BeautySalon\\Data\\Migrations\\20260602163100_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\macie\\source\\repos\\BeautySalon\\BeautySalon\\Data\\Migrations\\20260602163100_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:31:00.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AvailableSlot.cs",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Models\\AvailableSlot.cs",
+              "RelativeDocumentMoniker": "BeautySalon\\Models\\AvailableSlot.cs",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Models\\AvailableSlot.cs",
+              "RelativeToolTip": "BeautySalon\\Models\\AvailableSlot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:24:43.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "BeautySalon\\Models\\Reservation.cs",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Models\\Reservation.cs",
+              "RelativeToolTip": "BeautySalon\\Models\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:24:08.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Service.cs",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Models\\Service.cs",
+              "RelativeDocumentMoniker": "BeautySalon\\Models\\Service.cs",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Models\\Service.cs",
+              "RelativeToolTip": "BeautySalon\\Models\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:23:49.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "BeautySalon\\Models\\AppUser.cs",
+              "ToolTip": "D:\\Szko\u0142a\\WSB\\BeautySalon\\BeautySalon\\BeautySalon\\Models\\AppUser.cs",
+              "RelativeToolTip": "BeautySalon\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:23:23.987Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

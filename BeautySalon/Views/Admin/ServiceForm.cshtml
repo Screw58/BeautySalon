@@ -1,0 +1,111 @@
+﻿@model BeautySalon.ViewModels.ServiceFormViewModel
+
+@{
+    Layout = "_AdminLayout";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+
+    <h1 class="mb-0">
+
+        @if (Model.Id == 0)
+        {
+            <text>Nowa usługa</text>
+        }
+        else
+        {
+            <text>Edycja usługi</text>
+        }
+
+    </h1>
+
+    <a asp-controller="Admin"
+       asp-action="Services"
+       class="btn btn-outline-secondary">
+
+        Powrót do listy usług
+
+    </a>
+
+</div>
+
+<hr />
+
+<form method="post"
+      enctype="multipart/form-data"
+      asp-action="SaveService">
+
+    <input asp-for="Id" type="hidden" />
+
+    <input asp-for="ImageUrl"
+           type="hidden" />
+
+    <div class="mb-3">
+
+        <label asp-for="Name">Nazwa usługi</label>
+
+        <input asp-for="Name"
+               class="form-control" />
+
+    </div>
+
+    <div class="mb-3">
+
+        <label asp-for="Description">Opis usługi</label>
+
+        <textarea asp-for="Description"
+                  class="form-control"
+                  rows="5"></textarea>
+
+    </div>
+
+    <div class="mb-3">
+
+        <label asp-for="Price">Cena</label>
+
+        <input asp-for="Price"
+               class="form-control" />
+
+    </div>
+
+    <div class="mb-3">
+
+        <label asp-for="DurationMinutes">
+            Czas trwania (minuty)
+        </label>
+
+        <input asp-for="DurationMinutes"
+               class="form-control" />
+
+    </div>
+
+    <div class="mb-3">
+
+        <label>
+            Zdjęcie
+        </label>
+
+        <input asp-for="Image"
+               type="file"
+               class="form-control" />
+
+    </div>
+
+    @if (!string.IsNullOrWhiteSpace(Model.ImageUrl))
+    {
+        <div class="mb-3">
+
+            <img src="@Model.ImageUrl"
+                 width="250"
+                 class="rounded" />
+
+        </div>
+    }
+
+    <button class="btn btn-main">
+
+        Zapisz
+
+    </button>
+
+</form>

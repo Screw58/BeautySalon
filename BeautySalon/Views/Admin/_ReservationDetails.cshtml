@@ -1,0 +1,116 @@
+﻿@model BeautySalon.Models.Reservation
+
+@using static BeautySalon.Helpers.ClassHelpers
+
+<div class="p-3">
+
+    <h4 class="mb-4">
+        Szczegóły rezerwacji
+    </h4>
+
+    <div class="mb-2">
+        <strong>Klient:</strong>
+        @Model.User.Email
+    </div>
+
+    <div class="mb-2">
+        <strong>Usługa:</strong>
+        @Model.Service.Name
+    </div>
+
+    <div class="mb-2">
+        <strong>Data:</strong>
+        @Model.ReservationDate.ToString("dd.MM.yyyy HH:mm")
+    </div>
+
+    <div class="mb-2">
+        <strong>Czas trwania:</strong>
+        @Model.Service.DurationMinutes min
+    </div>
+
+    <div class="mb-2">
+        <strong>Cena:</strong>
+        @Model.ServicePrice zł
+    </div>
+
+    <div class="mb-2">
+
+        <strong>Status:</strong>
+
+        @switch (Model.Status)
+        {
+            case ReservationStatus.Pending:
+                <span class="badge bg-warning text-dark">
+                    Oczekuje
+                </span>
+                break;
+
+            case ReservationStatus.Approved:
+                <span class="badge bg-success">
+                    Zatwierdzona
+                </span>
+                break;
+
+            case ReservationStatus.Rejected:
+                <span class="badge bg-danger">
+                    Odrzucona
+                </span>
+                break;
+
+            default:
+                <span class="badge bg-secondary">
+                    Anulowana
+                </span>
+                break;
+        }
+
+    </div>
+
+    @if (!string.IsNullOrWhiteSpace(Model.Notes))
+    {
+        <div class="mt-3">
+
+            <strong>Notatka:</strong>
+
+            <div class="alert alert-light mt-2">
+                @Model.Notes
+            </div>
+
+        </div>
+    }
+    <hr />
+
+    <div class="d-flex gap-2 mt-3">
+
+        @if (Model.Status == ReservationStatus.Pending)
+        {
+            <form asp-action="ApproveReservation"
+                  method="post">
+
+                <input type="hidden"
+                       name="reservationId"
+                       value="@Model.Id" />
+
+                <button class="btn btn-success">
+                    Akceptuj
+                </button>
+
+            </form>
+
+            <button class="btn btn-danger"
+                    onclick="showRejectDialog(@Model.Id)">
+                Odrzuć
+            </button>
+        }
+
+        @if (Model.Status == ReservationStatus.Approved)
+        {
+            <button class="btn btn-secondary"
+                    onclick="showCancelDialog(@Model.Id)">
+                Anuluj
+            </button>
+        }
+
+    </div>
+
+</div>

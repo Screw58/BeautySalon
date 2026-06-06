@@ -1,0 +1,296 @@
+﻿@using BeautySalon.ViewModels
+
+@model AdminReservationsViewModel
+@using static BeautySalon.Helpers.ClassHelpers
+@{
+    Layout = "_AdminLayout";
+}
+
+<h2 class="mb-4">
+    Wszystkie rezerwacje
+</h2>
+
+<div class="table-responsive">
+
+    <table class="table table-hover align-middle">
+
+        <thead>
+
+            <tr>
+
+                <th>Data</th>
+
+                <th>ID</th>
+
+                <th>Usługa</th>
+
+                <th>Kwota</th>
+
+                <th>Użytkownik</th>
+
+                <th>Status</th>
+
+                <th></th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model.Reservations)
+            {
+                <tr>
+
+                    <td>
+                        @item.ReservationDate.ToString("dd.MM.yyyy HH:mm")
+                    </td>
+
+                    <td>#@item.Id</td>
+
+                    <td>
+                        @item.Service.Name
+                    </td>
+
+                    <td>
+                        @item.ServicePrice zł
+                    </td>
+
+                    <td>
+                        @item.User.Email
+                    </td>
+
+                    <td>
+
+                        @switch (item.Status)
+                        {
+                            case ReservationStatus.Pending:
+
+                                <span class="badge bg-warning text-dark">
+                                    Oczekuje
+                                </span>
+
+                                break;
+
+                            case ReservationStatus.Approved:
+
+                                <span class="badge bg-success">
+                                    Zatwierdzona
+                                </span>
+
+                                break;
+
+                            case ReservationStatus.Rejected:
+
+                                <span class="badge bg-danger">
+                                    Odrzucona
+                                </span>
+
+                                break;
+
+                            default:
+
+                                <span class="badge bg-secondary">
+                                    Anulowana
+                                </span>
+
+                                break;
+                        }
+
+                    </td>
+
+                    <td>
+
+                        @if (item.Status == ReservationStatus.Pending)
+                        {
+                            <form asp-action="ApproveReservation"
+                                  asp-route-id="@item.Id"
+                                  method="post"
+                                  class="d-inline">
+
+                                <button class="btn btn-success btn-sm">
+
+                                    Akceptuj
+
+                                </button>
+
+                            </form>
+
+                            <button class="btn btn-danger btn-sm" onclick="showRejectModal(@item.Id)">
+
+                                Odrzuć
+
+                            </button>
+                        }
+                        @if (item.Status == ReservationStatus.Approved)
+                        {
+                            <button class="btn btn-sm btn-secondary"
+                                    onclick="showCancelDialog(@item.Id)">
+                                Anuluj
+                            </button>
+                        }
+
+                    </td>
+
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</div>
+@if (Model.TotalPages > 1)
+{
+    <nav class="mt-4">
+
+        <ul class="pagination">
+
+            @for (int i = 1; i <= Model.TotalPages; i++)
+            {
+                <li class="page-item @(i == Model.CurrentPage ? "active" : "")">
+
+                    <a class="page-link"
+                       asp-action="Reservations"
+                       asp-route-page="@i">
+
+                        @i
+
+                    </a>
+
+                </li>
+            }
+
+        </ul>
+
+    </nav>
+}
+
+<div class="modal fade"
+     id="rejectModal">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <form asp-action="RejectReservation"
+                  method="post">
+
+                <div class="modal-header">
+
+                    <h5>
+                        Powód odmowy
+                    </h5>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <input type="hidden"
+                           id="reservationId"
+                           name="ReservationId" />
+
+                    <textarea class="form-control"
+                              rows="5"
+                              name="Reason"
+                              required>
+                    </textarea>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="submit"
+                            class="btn btn-danger">
+
+                        Odrzuć wizytę
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="modal fade"
+     id="cancelModal">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <form asp-action="CancelReservation"
+                  method="post">
+
+                <div class="modal-header">
+
+                    <h5>
+                        Anulowanie rezerwacji
+                    </h5>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <input type="hidden"
+                           id="cancelReservationId"
+                           name="reservationId" />
+
+                    <textarea class="form-control"
+                              rows="4"
+                              name="note"
+                              placeholder="Powód anulowania">
+                    </textarea>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="submit"
+                            class="btn btn-danger">
+                        Anuluj rezerwację
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+
+    function showRejectModal(id)
+    {
+        document
+            .getElementById(
+                "reservationId")
+            .value = id;
+
+        new bootstrap.Modal(
+            document.getElementById(
+                "rejectModal"))
+            .show();
+    }
+        function showCancelDialog(id)
+    {
+        document
+            .getElementById(
+                "cancelReservationId")
+            .value = id;
+
+        new bootstrap.Modal(
+            document.getElementById(
+                "cancelModal"))
+            .show();
+    }
+
+</script>

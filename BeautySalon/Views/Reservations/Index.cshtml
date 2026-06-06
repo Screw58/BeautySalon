@@ -1,0 +1,119 @@
+﻿@model IEnumerable<BeautySalon.Models.Reservation>
+
+@using BeautySalon.Helpers
+@using static BeautySalon.Helpers.ClassHelpers
+
+@{
+    ViewData["Title"] = "Moje wizyty";
+}
+
+<div class="container mt-5">
+
+    <h1 class="mb-4">
+        Moje wizyty
+    </h1>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            Nie posiadasz jeszcze żadnych wizyt.
+        </div>
+    }
+    else
+    {
+        <div class="reservation-grid">
+
+            @foreach (var item in Model)
+            {
+                <div class="reservation-card">
+
+                    <h3 class="reservation-title">
+                        @item.Service.Name
+                    </h3>
+
+                    <div class="reservation-details">
+
+                        <div>
+                            📅
+                            @item.ReservationDate.ToString("dd.MM.yyyy HH:mm")
+                        </div>
+
+                        <div>
+                            💰
+                            @item.ServicePrice.ToString("0.00") zł
+                        </div>
+
+                        <div>
+                            ⏱
+                            @item.Service.DurationMinutes min
+                        </div>
+
+                    </div>
+
+                    @if (item.Status == ReservationStatus.Rejected &&
+                                !string.IsNullOrWhiteSpace(item.Notes))
+                    {
+                        <div class="reservation-note">
+
+                            <strong>
+                                Powód odrzucenia:
+                            </strong>
+
+                            <br />
+
+                            @item.Notes
+
+                        </div>
+                    }
+
+                    <div class="reservation-footer">
+
+                        <span class="text-muted">
+                            Rezerwacja #@item.Id
+                        </span>
+
+                        <div class="reservation-status">
+
+                            @if (item.Status == ReservationStatus.Approved &&
+                                                item.ReservationDate < DateTime.Now)
+                            {
+                                <span class="badge bg-primary">
+                                    Zakończona
+                                </span>
+                            }
+                            else if (item.Status == ReservationStatus.Approved)
+                            {
+                                <span class="badge bg-success">
+                                    Zatwierdzona
+                                </span>
+                            }
+                            else if (item.Status == ReservationStatus.Pending)
+                            {
+                                <span class="badge bg-warning text-dark">
+                                    Oczekuje
+                                </span>
+                            }
+                            else if (item.Status == ReservationStatus.Rejected)
+                            {
+                                <span class="badge bg-danger">
+                                    Odrzucona
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">
+                                    Anulowana
+                                </span>
+                            }
+
+                        </div>
+
+                    </div>
+
+                </div>
+            }
+
+        </div>
+    }
+
+</div>

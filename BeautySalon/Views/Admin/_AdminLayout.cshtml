@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"]</title>
+
+    <link rel="stylesheet"
+          href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <link rel="stylesheet"
+          href="~/css/site.css" />
+
+</head>
+
+<body>
+
+    <div class="admin-topbar">
+
+        <a asp-controller="Home"
+           asp-action="Index">
+
+            ← Powrót do strony głównej
+
+        </a>
+
+    </div>
+
+    <div class="admin-wrapper">
+
+        <div class="admin-sidebar">
+
+            <h4>
+                Administrator
+            </h4>
+
+            <a asp-controller="Admin"
+               asp-action="Reservations">
+
+                Wszystkie rezerwacje
+
+            </a>
+
+            <a asp-controller="Admin"
+               asp-action="Calendar"
+               class="admin-menu-link">
+
+                Kalendarz
+
+            </a>
+
+            <a asp-controller="Admin"
+               asp-action="Services">
+
+                Zarządzaj usługami
+
+            </a>
+
+        </div>
+
+        <div class="admin-content">
+
+            @RenderBody()
+
+        </div>
+
+    </div>
+
+</body>
+</html>

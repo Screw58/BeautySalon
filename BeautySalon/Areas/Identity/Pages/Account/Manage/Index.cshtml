@@ -1,0 +1,86 @@
+﻿@page
+@model IndexModel
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Moje konto";
+}
+
+<div class="account-wrapper">
+
+    <div class="account-card">
+
+        <div class="account-header">
+
+            <h2>Moje konto</h2>
+
+            <p>
+                Zarządzaj swoimi danymi
+            </p>
+
+        </div>
+
+        <div class="account-row">
+
+            <span>Imię</span>
+
+            <strong>
+                @Model.FirstName
+            </strong>
+
+        </div>
+
+        <div class="account-row">
+
+            <span>Nazwisko</span>
+
+            <strong>
+                @Model.LastName
+            </strong>
+
+        </div>
+
+        <div class="account-row">
+
+            <span>Adres e-mail</span>
+
+            <strong>
+                @Model.Email
+            </strong>
+
+        </div>
+
+        <div class="account-row">
+
+            <span>Numer telefonu</span>
+
+            <strong>
+                @Model.PhoneNumber               
+            </strong>
+
+        </div>
+
+        <div class="account-row">
+
+            <span>Data utworzenia konta</span>
+
+            <strong>
+                @Model.CreatedAt.ToString("dd.MM.yyyy")
+            </strong>
+
+        </div>
+
+        <div class="mt-4">
+
+            <a asp-page="./ChangePassword"
+               class="btn btn-primary">
+
+                Zmień hasło
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>

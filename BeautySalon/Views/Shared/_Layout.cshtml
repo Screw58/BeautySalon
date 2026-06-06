@@ -1,0 +1,92 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - BeautySalon</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/BeautySalon.styles.css" asp-append-version="true" />
+</head>
+<body>
+
+    <nav class="navbar top-navbar">
+        <div class="container">
+
+            <a class="navbar-brand"
+               asp-controller="Home"
+               asp-action="Index">
+
+                <span class="logo-main">
+                    SALON
+                </span>
+
+                <span class="logo-sub">
+                    KOSMETYCZNY
+                </span>
+
+            </a>
+
+            <div class="d-flex align-items-center">
+
+                @if (User.IsInRole("Admin"))
+                {
+                    <a asp-controller="Admin"
+                       asp-action="Reservations"
+                       class="text-dark me-4">
+                        Panel Administratora
+                    </a>
+                }
+
+                <partial name="_LoginPartial" />
+
+            </div>
+
+        </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg menu-navbar">
+        <div class="container">
+
+            <div class="navbar-nav">
+
+                <a class="nav-link"
+                   asp-controller="Home"
+                   asp-action="Index">
+                    Główna
+                </a>
+
+                <a class="nav-link"
+                   asp-controller="Services"
+                   asp-action="Index">
+                    Usługi
+                </a>
+
+                <a class="nav-link"
+                   asp-controller="Reservations"
+                   asp-action="Index">
+                    Wizyty
+                </a>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

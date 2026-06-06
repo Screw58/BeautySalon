@@ -1,0 +1,220 @@
+﻿@model BeautySalon.ViewModels.ReservationCreateViewModel
+
+@{
+    ViewData["Title"] = "Utwórz rezerwację";
+}
+
+<div class="container py-5">
+
+    <div class="row">
+
+        <div class="col-lg-5">
+
+            <img src="@Model.ImageUrl"
+                 class="img-fluid rounded shadow" />
+
+        </div>
+
+        <div class="col-lg-7">
+
+            <h1>
+                @Model.ServiceName
+            </h1>
+
+            <p>
+                @Model.ServiceDescription
+            </p>
+
+            <p>
+                <strong>Czas trwania:</strong>
+                @Model.DurationMinutes min
+            </p>
+
+            <p class="service-price">
+                @Model.Price zł
+            </p>
+
+            <hr />
+
+            <form asp-action="Create"
+                  method="post">
+
+                <input asp-for="ServiceId"
+                       type="hidden" />
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+
+                        Termin wizyty
+
+                    </label>
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+
+                            Data wizyty
+
+                        </label>
+
+                        <input asp-for="Date"
+                               type="date"
+                               class="form-control"
+                               id="reservationDate"/>
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+
+                            Godzina wizyty
+
+                        </label>
+
+                        <select asp-for="Time"
+                                class="form-control"
+                                id="availableHours">
+
+                            <option value="">
+                                Najpierw wybierz datę
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <button type="submit"
+                        class="btn btn-main"
+                        id="submitReservation"
+                        disabled>
+
+                    Potwierdź rezerwację
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts
+{
+    <script>
+
+        document.addEventListener('DOMContentLoaded', function ()
+        {
+            const dateInput =
+                document.getElementById('reservationDate');
+
+            const hoursSelect =
+                document.getElementById('availableHours');
+
+            const submitButton =
+                document.getElementById('submitReservation');
+
+            const serviceId =
+                @Model.ServiceId;
+
+            const today =
+                new Date()
+                    .toISOString()
+                    .split('T')[0];
+
+            dateInput.min = today;
+
+            function validateForm()
+            {
+                submitButton.disabled =
+                    !dateInput.value ||
+                    !hoursSelect.value;
+            }
+
+                    function loadHours()
+        {
+            const date = dateInput.value;
+
+            hoursSelect.innerHTML =
+                '<option value="">Wybierz godzinę</option>';
+
+            validateForm();
+
+            if (!date)
+            {
+                return;
+            }
+
+            const selectedDate =
+                new Date(date);
+
+            const day =
+                selectedDate.getDay();
+
+            if (day === 0 || day === 6)
+            {
+                hoursSelect.innerHTML =
+                    '<option value="">Salon nie pracuje w weekendy</option>';
+
+                validateForm();
+
+                return;
+            }
+
+            fetch(`/Reservations/GetAvailableHours?serviceId=${serviceId}&date=${date}`)
+                .then(response => response.json())
+                .then(data =>
+                {
+                    hoursSelect.innerHTML =
+                        '<option value="">Wybierz godzinę</option>';
+
+                    data.forEach(hour =>
+                    {
+                        const option =
+                            document.createElement('option');
+
+                        option.value = hour;
+                        option.text = hour;
+
+                        hoursSelect.appendChild(option);
+                    });
+
+                    validateForm();
+                })
+                .catch(error =>
+                {
+                    console.error(error);
+
+                    hoursSelect.innerHTML =
+                        '<option value="">Brak dostępnych godzin</option>';
+
+                    validateForm();
+                });
+        }
+
+            dateInput.addEventListener(
+                'change',
+                function ()
+                {
+                    loadHours();
+                });
+
+            hoursSelect.addEventListener(
+                'change',
+                function ()
+                {
+                    validateForm();
+                });
+
+            loadHours();
+
+            validateForm();
+        });
+
+    </script>
+}

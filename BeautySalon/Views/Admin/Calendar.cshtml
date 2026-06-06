@@ -1,0 +1,259 @@
+﻿@using BeautySalon.ViewModels
+@model AdminCalendarViewModel
+
+@{
+    Layout = "_AdminLayout";
+}
+<div class="d-flex justify-content-between align-items-center mb-4">
+
+    <a asp-action="Calendar"
+       asp-route-startDate="@Model.WeekStart.AddDays(-7).ToString("yyyy-MM-dd")"
+       class="btn btn-outline-secondary">
+
+        ← Poprzedni tydzień
+
+    </a>
+
+    <h2>
+
+        @(Model.WeekStart.ToString("dd.MM.yyyy"))
+
+        -
+
+        @(Model.WeekStart.AddDays(4).ToString("dd.MM.yyyy"))
+
+    </h2>
+
+    <a asp-action="Calendar"
+       asp-route-startDate="@Model.WeekStart.AddDays(7).ToString("yyyy-MM-dd")"
+       class="btn btn-outline-secondary">
+
+        Następny tydzień →
+
+    </a>
+
+</div>
+<div class="calendar-grid">
+
+    @for (int i = 0; i < 5; i++)
+    {
+        var day = Model.WeekStart.AddDays(i);
+
+        <div class="calendar-day">
+
+            <div class="calendar-header">
+
+                @day.ToString("dddd")
+
+                <br />
+
+                @day.ToString("dd.MM")
+
+            </div>
+
+            @{
+                var dayReservations =
+                Model.Reservations
+                .Where(x =>
+                x.ReservationDate.Date
+                == day.Date)
+
+                .OrderBy(x =>
+                x.ReservationDate);
+            }
+
+            @foreach (var reservation in dayReservations)
+            {
+                <div class="calendar-event"
+                     onclick="showReservation(@reservation.Id)">
+
+                    @reservation.ReservationDate.ToString("HH:mm")
+
+                    -
+
+                    @reservation.Service.Name
+
+                </div>
+            }
+
+        </div>
+    }
+
+</div>
+
+<div class="modal fade"
+     id="reservationModal"
+     tabindex="-1">
+
+    <div class="modal-dialog modal-lg">
+
+        <div class="modal-content">
+
+            <div id="reservationDetails">
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="modal fade"
+     id="rejectModal">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <form asp-action="RejectReservation"
+                  method="post">
+
+                <div class="modal-body">
+
+                    <input type="hidden"
+                           id="rejectReservationId"
+                           name="reservationId" />
+
+                    <textarea class="form-control"
+                              name="note"
+                              rows="4"
+                              placeholder="Powód odmowy">
+                    </textarea>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button class="btn btn-danger">
+                        Odrzuć
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="modal fade"
+     id="cancelModal">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <form asp-action="CancelReservation"
+                  method="post">
+
+                <div class="modal-body">
+
+                    <input type="hidden"
+                           id="cancelReservationId"
+                           name="reservationId" />
+
+                    <textarea class="form-control"
+                              name="note"
+                              rows="4"
+                              placeholder="Powód anulowania">
+                    </textarea>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button class="btn btn-secondary">
+                        Anuluj wizytę
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+<style>
+
+    .calendar-grid {
+        display: grid;
+        grid-template-columns: repeat(5,1fr);
+        gap: 20px;
+    }
+
+    .calendar-day {
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,.1);
+        min-height: 600px;
+    }
+
+    .calendar-header {
+        background: #7c3aed;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        font-weight: 600;
+    }
+
+    .calendar-event {
+        margin: 10px;
+        padding: 10px;
+        background: #f3e8ff;
+        border-left: 4px solid #7c3aed;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+</style>
+<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+
+    async function showReservation(id)
+    {
+        const response =
+            await fetch(
+                '/Admin/ReservationDetails?id=' + id);
+
+        const html =
+            await response.text();
+
+        document
+            .getElementById(
+                'reservationDetails')
+            .innerHTML = html;
+
+        new bootstrap.Modal(
+            document.getElementById(
+                'reservationModal'))
+            .show();
+    }
+        function showRejectDialog(id)
+    {
+        document
+            .getElementById(
+                'rejectReservationId')
+            .value = id;
+
+        new bootstrap.Modal(
+            document.getElementById(
+                'rejectModal'))
+            .show();
+    }
+
+    function showCancelDialog(id)
+    {
+        document
+            .getElementById(
+                'cancelReservationId')
+            .value = id;
+
+        new bootstrap.Modal(
+            document.getElementById(
+                'cancelModal'))
+            .show();
+    }
+
+</script>
